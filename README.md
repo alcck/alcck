@@ -7,7 +7,8 @@ Hi there, I'm Gokce</a> 👋
 I’m working in robotics and coding education 💻 !
 </h2> 
 
-- 🔭 I aim to work in ethical technology and green solutions 
+- 🔭 I aim to work in ethical technology and green solutions
+- 🖥️ Building skills on Network / System Engineering
 - 🌱 [CV](https://alcck.github.io/CV/)
 - ⚡ Fun fact: FOSS ftw.
 
