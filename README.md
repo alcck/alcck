@@ -8,7 +8,7 @@ I’m working in robotics and coding education 💻 !
 </h2> 
 
 - 🔭 I aim to work in ethical technology and green solutions
-- 🖥️ Building skills on Network / System Engineering
+- 🤖 Building skills on robotics
 - 🌱 [CV](https://alcck.github.io/CV/)
 - ⚡ Fun fact: FOSS ftw.
 
